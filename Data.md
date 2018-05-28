@@ -1,0 +1,1 @@
+Collecting together information about data handled by the application.
